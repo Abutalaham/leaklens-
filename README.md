@@ -157,3 +157,4 @@ leaklens/
 - **Text-Only PDF Redaction:** PDF redaction rebuilds a secure text-only document via `reportlab` to ensure nothing hidden remains in unflattened streams.
 - **Model Training:** The model is trained on synthetic snippets; real-world obfuscated code may require user review. Rotating credentials remains the primary remediation for leaked secrets.
 # leaklens-
+# LeakLens-Unofficial
